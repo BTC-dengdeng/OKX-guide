@@ -95,14 +95,14 @@ OKX Wallet支持：
 
 ---
 
-## 交易所对比
+## 主流交易所手续费对比
 
-| 交易所     | 邀请码          |
-| ------- | ------------ |
-| OKX     | OKOFFICIALLY |
-| Binance | BNOFFICIAL   |
-| Bybit   | BYOFFICIAL   |
-| Bitget  | BGOfficial   |
+| 交易所 | 邀请码 | 现货手续费 | 合约手续费 | 特色优势 |
+|---------|---------|---------|---------|---------|
+| OKX | OKOFFICIALLY | 0.08%-0.10% | 0.02% / 0.05% | Web3生态强 |
+| Binance | BNOFFICIAL | 0.10% | 0.02% / 0.05% | 流动性全球领先 |
+| Bybit | BYOFFICIAL | 0.10% | 0.02% / 0.055% | 合约用户多 |
+| Bitget | BGOfficial | 0.10% | 0.02% / 0.06% | 跟单交易优势 |
 
 ---
 
